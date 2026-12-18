@@ -1,0 +1,4 @@
+CONTAINER ID   IMAGE         COMMAND                  CREATED              STATUS                          PORTS     NAMES
+fde071e2fbda   alpine        "/bin/sh"                37 seconds ago       Exited (0) 19 seconds ago                 alpine-it-demo
+eb7b600031e9   alpine        "echo 'hello from al…"   46 seconds ago       Exited (0) 45 seconds ago                 epic_euler
+c6b60a534761   hello-world   "/hello"                 About a minute ago   Exited (0) About a minute ago             nice_elion
